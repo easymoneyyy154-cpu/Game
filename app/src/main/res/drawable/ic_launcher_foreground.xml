@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer ambient backglow of the crate -->
+    <path
+        android:fillColor="#33FF9E00"
+        android:pathData="M54,16 L86,32 L86,66 L54,82 L22,66 L22,32 Z" />
+
+    <!-- Main Crate Core Shape (Isometric style lootbox) -->
+    <!-- Left Face -->
+    <path
+        android:fillColor="#E6A100"
+        android:pathData="M54,24 L28,37 L28,67 L54,81 Z" />
+        
+    <!-- Right Face -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M54,24 L80,37 L80,67 L54,81 Z" />
+
+    <!-- Top Lid Face -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M54,24 L80,37 L54,50 L28,37 Z" />
+
+    <!-- Isometric Lock plate in Front (Neon Orange centered) -->
+    <path
+        android:fillColor="#FF3D00"
+        android:pathData="M50,48 L58,44 L58,56 L49,59 Z" />
+
+    <!-- Glowing lock center star (Pure White star detail) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,49 L55.5,51.5 L58.5,51.5 L56,53 L57.5,56 L54,54.5 L50.5,56 L52,53 L49.5,51.5 L52.5,51.5 Z" />
+
+    <!-- High-impact decorative accent lines (isometric structural straps) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M28,37 L54,50 L80,37" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,50 L54,81" />
+</vector>

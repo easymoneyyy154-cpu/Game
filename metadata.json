@@ -1,0 +1,6 @@
+{
+  "name": "Case Simulator",
+  "description": "Gamer-themed case opening simulator with interactive rolling spin animations, weapon inventories, upgraders, contract exchange, and idle clicking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
